@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to Fern.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe your workflow without personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like Fern to help?
+    validations:
+      required: true

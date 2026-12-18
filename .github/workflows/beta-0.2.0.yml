@@ -1,0 +1,29 @@
+name: Publish verified Fern 0.2.0 beta
+on:
+  push:
+    tags: ['v0.2.0']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify the original build and package only the app and user guide
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 --output original.zip 'https://github.com/Tapoozz/Fern/releases/download/v0.2.0/Fern-v0.2.0-windows-x64.zip'
+          echo 'a0d832673c0dd4fb2a0af213dbd23e407695c76647814f48353e49a481d36834  original.zip' | sha256sum --check
+          unzip original.zip fern.exe
+          zip -X Fern-v0.2.0-windows-x64.zip fern.exe README.md
+          sha256sum Fern-v0.2.0-windows-x64.zip > Fern-v0.2.0-windows-x64.zip.sha256
+          sha256sum fern.exe
+      - name: Publish the free Windows beta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.2.0 Fern-v0.2.0-windows-x64.zip Fern-v0.2.0-windows-x64.zip.sha256 \
+            --verify-tag --prerelease --title 'Fern 0.2.0 beta for Windows x64' \
+            --notes-file releases/v0.2.0.md
