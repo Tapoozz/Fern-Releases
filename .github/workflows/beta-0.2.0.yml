@@ -1,7 +1,8 @@
 name: Publish verified Fern 0.2.0 beta
 on:
   push:
-    tags: ['v0.2.0']
+    branches: ['releases']
+    paths: ['.github/workflows/beta-0.2.0.yml']
 permissions:
   contents: write
 jobs:
