@@ -22,7 +22,25 @@ Fern is a lightweight file manager for Windows x64. **Fern is free during beta.*
 | Ctrl+Shift+D | Duplicate a tab |
 | Ctrl+Shift+T | Reopen a closed tab |
 
-Drag tabs to rearrange them. In **View**, customize keyboard shortcuts, enable tab restoration or calculate folder sizes. Folder sizes skip junctions and are cleared on refresh. Video playback uses installed Windows Media Foundation codecs. Some untrusted files cannot be previewed.
+Drag tabs to rearrange them. Choose **View** to calculate folder sizes. Fern skips junctions and clears the measurements on refresh. Video playback uses installed Windows Media Foundation codecs. Some untrusted files cannot be previewed.
+
+## In the 0.3.0 Windows preview
+
+Use **Settings** (Ctrl+,) to configure keyboard shortcuts, tab restoration and appearance. Index follows the desktop by default. Choose a fixed light or dark version of Index, Studio or Dune to override it. In 0.2.0, shortcut and startup preferences are in **View**.
+
+Drag the handle on the left edge of the preview to resize it. Double-click the handle to reset. Alt+P docks the preview. Space expands it temporarily and Escape returns to your previous layout. Images support zoom, pan and rotation without changing the original. For a local video or audio file, click Play, then use the timeline to seek.
+
+| Shortcut | Action |
+| --- | --- |
+| Ctrl+Shift+Y | Open a second folder. Use **View > Compare folders** to compare names, sizes and modification times at the current level. Matching metadata does not guarantee identical contents. |
+| Ctrl+Shift+S | Add selected paths to the file shelf. Navigate to a destination and use **Shelf actions** to copy the collection. |
+| Alt+S | Hide or show the shelf. Closing the window clears its list. |
+| Ctrl+Shift+R | Check a batch of proposed names before applying a rename. |
+| Ctrl+J | Check transfers and request cancellation. Already completed items can remain in the destination. |
+| Ctrl+Shift+O | Browse the selected ZIP using Windows compressed folders. |
+| Ctrl+Shift+E | Extract selected members of an open ZIP to a destination you choose. |
+
+Choose **View > Workspaces and searches** to save a tab layout, a folder filter or a search. A workspace opens in a separate window. Opening a saved search reruns it in a new tab.
 
 ## Feedback
 
