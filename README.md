@@ -10,13 +10,13 @@ Fern is a desktop file manager for Windows, macOS and Linux. Keep folders open i
 
 ## Download Fern
 
-**0.3.3** introduces the Leaf fold icon on Windows and macOS. Ubuntu stays on [0.3.2](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.2) with its existing icon.
+**Fern 0.3.3** brings the Leaf fold icon to all three desktops. See the [previous release](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.2) for older downloads.
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
 | [Windows x64](#windows) | 0.3.3 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-windows-x64-setup.exe.sha256) |
 | [macOS 13 or later · Apple Silicon](#macos) | 0.3.3 | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg.sha256) |
-| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.2 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb.sha256) |
+| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.3 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-linux-amd64.deb.sha256) |
 
 The Mac and Ubuntu builds are **experimental**. The Windows installer is **unsigned**.
 
@@ -70,13 +70,13 @@ Finder may add a background to the app icon. On macOS 26, Finder may remain the 
 The package targets **Ubuntu 24.04 LTS on x86-64 (amd64)**. Check the download first.
 
 ```sh
-sha256sum -c Fern-v0.3.2-linux-amd64.deb.sha256
+sha256sum -c Fern-v0.3.3-linux-amd64.deb.sha256
 ```
 
-Once the check reports `OK`, install Fern and its dependencies with APT.
+Once the check reports `OK`, close Fern. Use the same APT command to install it or upgrade from 0.3.2. Your files and preferences stay in place.
 
 ```sh
-sudo apt install ./Fern-v0.3.2-linux-amd64.deb
+sudo apt install ./Fern-v0.3.3-linux-amd64.deb
 ```
 
 Open **Fern** from the applications menu or run `fern` in a terminal. To open a specific folder, use `fern "$HOME/Downloads"`. Your default file manager stays the same. Run `sudo apt remove fern` to uninstall while keeping your files and preferences.
