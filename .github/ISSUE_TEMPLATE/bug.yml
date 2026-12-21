@@ -8,8 +8,9 @@ body:
   - type: input
     id: versions
     attributes:
-      label: Fern version and Windows version
-      placeholder: Fern 0.2.0 on Windows 11
+      label: Fern version and operating system
+      description: Include your Windows, macOS or Linux version and processor type if known.
+      placeholder: Fern 0.3.2 on Ubuntu 24.04 amd64
     validations:
       required: true
   - type: textarea

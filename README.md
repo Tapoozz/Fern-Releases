@@ -1,70 +1,140 @@
-# Fern for Windows
+<img align="right" src="assets/fern.png" width="80" height="80" alt="">
 
-Fern is a lightweight file manager for Windows x64. **Fern is free during beta.** No subscription or activation is needed.
+# Fern
 
-[Windows beta downloads](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+Fern is a desktop file manager for Windows, macOS and Linux. Keep folders open in tabs, filter files as you type and watch a video or read a document without leaving the file list.
+
+**Free during beta.** No account, subscription or activation required.
+
+[Release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.2) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+
+## Download Fern 0.3.2
+
+| System | Download | Checksum |
+| --- | --- | --- |
+| [Windows x64](#windows) | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-windows-x64-setup.exe.sha256) |
+| [macOS 13 or later · Apple Silicon](#macos) | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-macos-arm64.dmg.sha256) |
+| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb.sha256) |
+
+The Mac and Ubuntu builds are **experimental**. The Windows installer is **unsigned**.
+
+> [!WARNING]
+> **macOS may block Fern from opening.** The app is ad hoc signed and lacks Apple Developer ID signing and notarization. Gatekeeper may say it can’t verify the developer. [Apple’s guide to opening downloaded apps](https://support.apple.com/en-us/102445)
 
 ## Get started
 
-1. Open [Windows releases](https://github.com/Tapoozz/Fern-Releases/releases). Under **Assets** for 0.3.2, choose **Fern-v0.3.2-windows-x64-setup.exe** and its matching `.sha256` file. GitHub's automatic source archives contain only public repository materials.
-2. In PowerShell, use `Get-FileHash .\Fern-v0.3.2-windows-x64-setup.exe -Algorithm SHA256` in the download folder. Check that the hash matches the value in the checksum file. This beta is unsigned.
-3. If you made the ZIP version of Fern your default folder opener, use **View > Folder defaults** in that copy to restore your previous defaults before switching. Keep the old executable until you have restored them.
-4. Close all Fern windows, then run setup. Fern installs for this Windows account in `%LOCALAPPDATA%\Programs\Fern`. Choose whether you want Start menu and desktop shortcuts.
+Save the installer and its matching `.sha256` file in the same folder. Open a terminal in that folder to check the download. If the checksum differs, stop and download both files again.
 
-Opening folders and drives in Fern is optional and requires separate confirmation. Win+E and certain Windows locations may still open File Explorer.
+### Windows
 
-For [0.3.0 and earlier](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.0), download the Windows x64 ZIP, verify its checksum, extract it to a permanent folder and run **fern.exe**.
+1. In PowerShell, run the command below. Compare the result with the first value in the checksum file. Uppercase and lowercase letters are equivalent.
 
-### Update or remove Fern
+   ```powershell
+   (Get-FileHash .\Fern-v0.3.2-windows-x64-setup.exe -Algorithm SHA256).Hash
+   ```
 
-Close Fern and run the newer setup file to update. If the installed executable goes missing, rerun setup before uninstalling. Older ZIP copies are separate and stay where you extracted them.
+2. If an older ZIP copy opens your folders by default, restore the previous defaults in that copy under **View → Folder defaults** before switching. Keep the old executable until you finish.
+3. Close Fern and run the installer. It installs for your account in `%LOCALAPPDATA%\Programs\Fern`. Choose Start menu and desktop shortcuts separately.
 
-To uninstall, use **Windows Settings > Apps > Installed apps** or **Apps & features** on Windows 10. Fern keeps your files and preferences. It restores folder and drive defaults that it still controls and preserves later changes.
+Opening folders and drives with Fern is optional and requires confirmation. Windows may still use File Explorer for Win+E and certain system locations.
 
-If the uninstaller reports that a folder command or its backup changed, keep Fern in place while you check the change. Reinstalling cannot reconstruct a lost backup. [Report a problem](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) without posting your paths or registry values.
+<details>
+<summary>Update, repair or remove Fern on Windows</summary>
 
-## What's new in 0.3.2
+Close Fern and run the newer installer to update. If the installed executable is missing, run setup again to repair it. Older portable copies stay where you extracted them.
 
-- Open a tab with **+**, or click **×** on an unpinned tab to close it without switching tabs.
-- Change text size in **Settings**. In **Shortcuts**, search for an action, click its row and press the new key combination.
-- Drag Details headings to reorder them. Double-click a column boundary to fit its contents.
-- Search highlights matching letters and ranks closer matches first.
-- Choose **Browse archive** to inspect files inside supported archives. Windows supplies the handlers, so the available formats depend on your Windows version.
+To remove Fern, open **Windows Settings → Apps → Installed apps** or **Apps & features** on Windows 10. Uninstall keeps your files and preferences. It restores defaults that Fern still controls and preserves later changes.
+
+If the uninstaller reports a changed folder command or backup, keep Fern in place and [report the problem](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml). Reinstalling cannot reconstruct a missing backup. Omit personal paths and registry values from your report.
+
+</details>
+
+### macOS
+
+Use a Mac with an **Apple Silicon** chip (M-series) and **macOS 13 or later**. Check the DMG in Terminal.
+
+```sh
+shasum -a 256 -c Fern-v0.3.2-macos-arm64.dmg.sha256
+```
+
+1. After the check reports `OK`, open the DMG and drag **Fern** into **Applications**.
+2. Eject the disk image. Open Fern from **Applications**.
+3. Choose **Skip for now** to try Fern with your current defaults. Revisit the options in **Settings → Mac Integration**.
+
+On macOS 26, Finder may remain the default folder viewer. You can enable **Open in Fern** and use **Services → Open in Fern** in Finder. Before removing Fern, use **Undo Setup** if you enabled integrations. Then quit Fern and move the app to the Trash.
+
+### Ubuntu
+
+The package targets **Ubuntu 24.04 LTS on x86-64 (amd64)**. Check the download first.
+
+```sh
+sha256sum -c Fern-v0.3.2-linux-amd64.deb.sha256
+```
+
+Once the check reports `OK`, install Fern and its dependencies with APT.
+
+```sh
+sudo apt install ./Fern-v0.3.2-linux-amd64.deb
+```
+
+Open **Fern** from the applications menu or run `fern` in a terminal. To open a specific folder, use `fern "$HOME/Downloads"`. Your default file manager stays the same. Run `sudo apt remove fern` to uninstall while keeping your files and preferences.
 
 ## Try these shortcuts
 
-| Shortcut | Action |
-| --- | --- |
-| Ctrl+F | Filter as you type. Try `ext:jpg,png` or `type:video size:>100mb`. Press Enter to include subfolders. |
-| Ctrl+G | Jump to recent, pinned or nearby folders |
-| Ctrl+L | Edit the path with folder suggestions |
-| Space | Preview a folder, image, document or video. Press Escape from the list to dismiss. |
-| Ctrl+Shift+P | Find a command |
-| Ctrl+Shift+D | Duplicate a tab |
-| Ctrl+Shift+T | Reopen a closed tab |
+| Action | Windows and Ubuntu | macOS |
+| --- | --- | --- |
+| Filter the current folder | Ctrl+F | ⌘F |
+| Jump to a folder | Ctrl+G | ⌘G |
+| Edit the path | Ctrl+L | ⌘L |
+| Find a command | Ctrl+Shift+P | ⇧⌘P |
+| New tab / close tab | Ctrl+T / Ctrl+W | ⌘T / ⌘W |
+| Duplicate / reopen a tab | Ctrl+Shift+D / Ctrl+Shift+T | ⇧⌘D / ⇧⌘T |
+| Preview the selection | Space | Space |
+| Toggle the docked preview | Alt+P | ⌥⌘P |
 
-Drag tabs to rearrange them. Choose **View > File tools > Calculate folder sizes**. Fern skips junctions and clears the measurements on refresh. Video playback uses installed Windows Media Foundation codecs. Some untrusted files cannot be previewed.
+**Find a file.** Try `ext:jpg,png`, `modified:today` or `type:video size:>100mb`. Press Enter or Return in the filter field to search subfolders. Escape clears the search.
+
+**Preview a file.** Select a file and press Space. On Windows and macOS this temporarily toggles the preview pane. On Ubuntu it expands the preview. Press Escape to return to the previous layout. Drag the divider to resize the pane. For video, use Play and the timeline. Playback depends on your installed codecs.
+
+**Measure folders.** Select the folders to measure, or clear the selection to measure all listed folders. Choose **Calculate folder sizes** under **View → File tools** on Windows, **Actions** on macOS or the top-right menu on Ubuntu. Refresh clears the measurements.
 
 ## Make Fern yours
 
-Use **Settings** (Ctrl+,) to configure keyboard shortcuts, tab restoration and appearance. Index follows the desktop by default. Choose a fixed light or dark version of Index, Studio or Dune to override it.
+**Index** follows your desktop’s appearance by default. You can also choose Index, Studio or Dune in light or dark mode. Drag tabs to reorder them and right-click a tab to pin or duplicate it.
 
-Drag the handle on the left edge of the preview to resize it. Double-click the handle to reset. Alt+P and the toolbar toggle the docked pane. Space opens a temporary preview at the same width. Escape dismisses it. Use the expand button in the pane header for a larger preview. Images support zoom, pan and rotation without changing the original. For a local video or audio file, click Play, then use the timeline to seek.
+- **Windows** — Press `Ctrl+,` to open **Settings**. In **Shortcuts**, search for an action, click its row and press the new keys.
+- **macOS** — Press `⌘,` to open **Settings**, then choose **Keyboard Shortcuts**.
+- **Ubuntu** — Press `Ctrl+,` to edit shortcuts. Change colors with the **Theme** picker and enable **Restore tabs at startup** in the top-right menu.
 
-| Shortcut | Action |
-| --- | --- |
-| Ctrl+Shift+Y | Open a second folder. Use **View > File tools > Compare folders** to compare names, sizes and modification times at the current level. Matching metadata does not guarantee identical contents. |
-| Ctrl+Shift+S | Add selected paths to the file shelf. Navigate to a destination and use **Shelf actions** to copy the collection. |
-| Alt+S | Hide or show the shelf. Closing the window clears its list. |
-| Ctrl+Shift+R | Check a batch of proposed names before applying a rename. |
-| Ctrl+J | Check transfers and request cancellation. Already completed items can remain in the destination. |
-| Ctrl+Shift+O | Browse a supported archive. |
-| Ctrl+Shift+E | Extract the selected files or folders from an archive. |
+### Working across folders on Windows and macOS
 
-Choose **View > Workspaces and searches** to save a tab layout, a folder filter or a search. A workspace opens in a separate window. Opening a saved search reruns it in a new tab.
+| Action | Windows | macOS |
+| --- | --- | --- |
+| Open a second folder pane | Ctrl+Shift+Y | ⇧⌘Y |
+| Add selected items to the file shelf | Ctrl+Shift+S | ⇧⌘S |
+| Show or hide the shelf | Alt+S | ⌥⌘S |
+| Preview a bulk rename | Ctrl+Shift+R | ⌥⌘R |
+| View transfers | Ctrl+J | ⌘J |
+| Browse an archive | Ctrl+Shift+O | ⇧⌘O |
+| Extract selected archive entries | Ctrl+Shift+E | ⇧⌘E |
+
+Use **Compare folders** to check names, sizes and modification times. Matching metadata alone cannot establish that two files have identical contents. The shelf holds items for the current window. To return to a tab layout or reuse a filter, choose **View → Workspaces and searches**.
+
+<details>
+<summary>Windows changes in 0.3.2</summary>
+
+- Use **+** to open a tab and **×** to close an unpinned tab without switching to it.
+- Choose a text size in **Settings**. Press F2 in the command palette to edit the selected command’s shortcut.
+- Drag Details headings to reorder them. Double-click a column boundary to fit its contents.
+- Search ranks closer matches first and highlights matching letters.
+- Space and the toolbar preview share the same width. Use the header button to expand the pane. Double-click the divider to reset its width.
+- Preview images with zoom, pan and rotation while leaving the original file untouched. Video and audio use Windows Media Foundation.
+- Browse supported archives with the file’s context menu. Available formats depend on the Windows archive handlers.
+
+</details>
 
 ## Feedback
 
-Search [existing issues](https://github.com/Tapoozz/Fern-Releases/issues) before filing a new one. Reports are public. Remove personal details, file paths and sensitive screenshots before posting.
+Search [existing issues](https://github.com/Tapoozz/Fern-Releases/issues) before [reporting a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) or [suggesting a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml). Include your Fern version, operating system and steps to reproduce the issue. Reports are public. Remove names, personal paths and sensitive screenshots.
 
-This repository hosts downloads and feedback. Fern's application source is private.
+Fern’s application source is private. GitHub’s automatic **Source code** archives contain this public guide and repository files. Use the [installer for your system](#download-fern-032) to run Fern.
