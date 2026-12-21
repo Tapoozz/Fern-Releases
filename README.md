@@ -6,15 +6,17 @@ Fern is a desktop file manager for Windows, macOS and Linux. Keep folders open i
 
 **Free during beta.** No account, subscription or activation required.
 
-[Release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.2) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+[0.3.3 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.3) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
-## Download Fern 0.3.2
+## Download Fern
 
-| System | Download | Checksum |
-| --- | --- | --- |
-| [Windows x64](#windows) | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-windows-x64-setup.exe.sha256) |
-| [macOS 13 or later · Apple Silicon](#macos) | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-macos-arm64.dmg.sha256) |
-| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb.sha256) |
+**0.3.3** introduces the Leaf fold icon on Windows and macOS. Ubuntu stays on [0.3.2](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.2) with its existing icon.
+
+| System | Version | Download | Checksum |
+| --- | --- | --- | --- |
+| [Windows x64](#windows) | 0.3.3 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-windows-x64-setup.exe.sha256) |
+| [macOS 13 or later · Apple Silicon](#macos) | 0.3.3 | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg.sha256) |
+| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.2 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.2/Fern-v0.3.2-linux-amd64.deb.sha256) |
 
 The Mac and Ubuntu builds are **experimental**. The Windows installer is **unsigned**.
 
@@ -30,7 +32,7 @@ Save the installer and its matching `.sha256` file in the same folder. Open a te
 1. In PowerShell, run the command below. Compare the result with the first value in the checksum file. Uppercase and lowercase letters are equivalent.
 
    ```powershell
-   (Get-FileHash .\Fern-v0.3.2-windows-x64-setup.exe -Algorithm SHA256).Hash
+   (Get-FileHash .\Fern-v0.3.3-windows-x64-setup.exe -Algorithm SHA256).Hash
    ```
 
 2. If an older ZIP copy opens your folders by default, restore the previous defaults in that copy under **View → Folder defaults** before switching. Keep the old executable until you finish.
@@ -54,14 +56,14 @@ If the uninstaller reports a changed folder command or backup, keep Fern in plac
 Use a Mac with an **Apple Silicon** chip (M-series) and **macOS 13 or later**. Check the DMG in Terminal.
 
 ```sh
-shasum -a 256 -c Fern-v0.3.2-macos-arm64.dmg.sha256
+shasum -a 256 -c Fern-v0.3.3-macos-arm64.dmg.sha256
 ```
 
-1. After the check reports `OK`, open the DMG and drag **Fern** into **Applications**.
+1. After the check reports `OK`, quit any running copy of Fern. Open the DMG, drag **Fern** into **Applications** and choose **Replace** if you’re updating.
 2. Eject the disk image. Open Fern from **Applications**.
 3. Choose **Skip for now** to try Fern with your current defaults. Revisit the options in **Settings → Mac Integration**.
 
-On macOS 26, Finder may remain the default folder viewer. You can enable **Open in Fern** and use **Services → Open in Fern** in Finder. Before removing Fern, use **Undo Setup** if you enabled integrations. Then quit Fern and move the app to the Trash.
+Finder may add a background to the app icon. On macOS 26, Finder may remain the default folder viewer. You can enable **Open in Fern** and use **Services → Open in Fern** in Finder. Before removing Fern, use **Undo Setup** if you enabled integrations. Then quit Fern and move the app to the Trash.
 
 ### Ubuntu
 
@@ -137,4 +139,4 @@ Use **Compare folders** to check names, sizes and modification times. Matching m
 
 Search [existing issues](https://github.com/Tapoozz/Fern-Releases/issues) before [reporting a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) or [suggesting a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml). Include your Fern version, operating system and steps to reproduce the issue. Reports are public. Remove names, personal paths and sensitive screenshots.
 
-Fern’s application source is private. GitHub’s automatic **Source code** archives contain this public guide and repository files. Use the [installer for your system](#download-fern-032) to run Fern.
+Fern’s application source is private. GitHub’s automatic **Source code** archives contain this public guide and repository files. Use the [installer for your system](#download-fern) to run Fern.
