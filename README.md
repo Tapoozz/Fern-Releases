@@ -9,7 +9,7 @@
 Opens a folder **6.7× faster than File Explorer** in our test.<br>
 Tabs, split view, instant filtering and video previews in a **970 KB** installer.
 
-**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64.dmg)** · **[Ubuntu](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb)**
+**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)** · **[Ubuntu](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb)**
 
 Free during beta. No account, subscription or activation.<br>
 <sub>The Windows installer is unsigned. The macOS and Ubuntu builds are experimental. <a href="#get-started">Setup guide</a></sub>
@@ -89,12 +89,14 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 **Fern 0.3.4** is available on all three platforms.
 
+**Mac keyboard fix** · After you double-click a folder, you can use the arrow keys immediately, even while files are loading. If you installed the original Mac 0.3.4, download the updated DMG below and replace your copy. The app still shows 0.3.4.
+
 [0.3.4 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
 | [Windows x64](#windows) | 0.3.4 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe.sha256) |
-| [macOS 13 or later · Apple Silicon](#macos) | 0.3.4 | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64.dmg.sha256) |
+| [macOS 13 or later · Apple Silicon](#macos) | 0.3.4 | [Mac keyboard fix (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg.sha256) |
 | [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.4 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb.sha256) |
 
 The Mac and Ubuntu builds are **experimental**. The Windows installer is **unsigned**.
@@ -132,13 +134,13 @@ If the uninstaller reports a changed folder command or backup, keep Fern in plac
 
 ### macOS
 
-Use a Mac with an **Apple Silicon** chip (M-series) and **macOS 13 or later**. Check the DMG in Terminal.
+Use a Mac with an **Apple Silicon** chip (M-series) and **macOS 13 or later**. Choose the DMG and checksum with `keyboard-fix` in their names. Check the DMG in Terminal.
 
 ```sh
-shasum -a 256 -c Fern-v0.3.4-macos-arm64.dmg.sha256
+shasum -a 256 -c Fern-v0.3.4-macos-arm64-keyboard-fix.dmg.sha256
 ```
 
-1. After the check reports `OK`, quit any running copy of Fern. Open the DMG, drag **Fern** into **Applications** and choose **Replace** if you’re updating.
+1. After the check reports `OK`, quit any running copy of Fern. Open the DMG. On the **Fern Preview** disk, drag **Fern** into **Applications** and choose **Replace** if you’re updating.
 2. Eject the disk image. Open Fern from **Applications**.
 3. Choose **Skip for now** to try Fern with your current defaults. Revisit the options in **Settings → Mac Integration**.
 
