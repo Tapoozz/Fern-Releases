@@ -6,17 +6,17 @@ Fern is a desktop file manager for Windows, macOS and Linux. Keep folders open i
 
 **Free during beta.** No account, subscription or activation required.
 
-[Windows 0.3.4 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+[0.3.4 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
 ## Download Fern
 
-**Windows 0.3.4** improves downloaded file previews, video playback and tab handling. macOS and Ubuntu remain on [0.3.3](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.3).
+**Fern 0.3.4** is available on all three platforms. Press **Ctrl+F** twice (**⌘F** twice on Mac) to search inside subfolders. Press **Space** to preview a file without leaving the list.
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
 | [Windows x64](#windows) | 0.3.4 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe.sha256) |
-| [macOS 13 or later · Apple Silicon](#macos) | 0.3.3 | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg.sha256) |
-| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.3 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-linux-amd64.deb.sha256) |
+| [macOS 13 or later · Apple Silicon](#macos) | 0.3.4 | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64.dmg.sha256) |
+| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.4 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb.sha256) |
 
 The Mac and Ubuntu builds are **experimental**. The Windows installer is **unsigned**.
 
@@ -56,7 +56,7 @@ If the uninstaller reports a changed folder command or backup, keep Fern in plac
 Use a Mac with an **Apple Silicon** chip (M-series) and **macOS 13 or later**. Check the DMG in Terminal.
 
 ```sh
-shasum -a 256 -c Fern-v0.3.3-macos-arm64.dmg.sha256
+shasum -a 256 -c Fern-v0.3.4-macos-arm64.dmg.sha256
 ```
 
 1. After the check reports `OK`, quit any running copy of Fern. Open the DMG, drag **Fern** into **Applications** and choose **Replace** if you’re updating.
@@ -70,14 +70,16 @@ Finder may add a background to the app icon. On macOS 26, Finder may remain the 
 The package targets **Ubuntu 24.04 LTS on x86-64 (amd64)**. Check the download first.
 
 ```sh
-sha256sum -c Fern-v0.3.3-linux-amd64.deb.sha256
+sha256sum -c Fern-v0.3.4-linux-amd64.deb.sha256
 ```
 
-Once the check reports `OK`, close Fern. Use the same APT command to install it or upgrade from 0.3.2. Your files and preferences stay in place.
+Once the check reports `OK`, close Fern. Use the same APT command to install or upgrade. Your files and preferences stay in place.
 
 ```sh
-sudo apt install ./Fern-v0.3.3-linux-amd64.deb
+sudo apt install ./Fern-v0.3.4-linux-amd64.deb
 ```
+
+For H.264 video playback, install `gstreamer1.0-libav` if your system skipped recommended packages.
 
 Open **Fern** from the applications menu or run `fern` in a terminal. To open a specific folder, use `fern "$HOME/Downloads"`. Your default file manager stays the same. Run `sudo apt remove fern` to uninstall while keeping your files and preferences.
 
@@ -94,13 +96,11 @@ Open **Fern** from the applications menu or run `fern` in a terminal. To open a 
 | Preview the selection | Space | Space |
 | Toggle the docked preview | Alt+P | ⌥⌘P |
 
-**Find a file.** Try `ext:jpg,png`, `modified:today` or `type:video size:>100mb`. Press Enter or Return in the filter field to search subfolders. Escape clears the search.
+**Find a file.** Try `ext:jpg,png`, `modified:today` or `type:video size:>100mb`. Repeat the Search shortcut to include subfolders and keep your query. You can also press Enter or Return in the search field. Ctrl+Backspace on Windows and Ubuntu or Option+Delete on Mac removes the previous word. Escape clears the search.
 
-**Preview a file.** Select a file and press Space. On Windows and macOS this temporarily toggles the preview pane. On Ubuntu it expands the preview. Press Escape to return to the previous layout. Drag the divider to resize the pane. For video, use Play and the timeline. Playback depends on your installed codecs.
+**Preview a file.** Select a file and press Space. Drag the divider to resize the pane. Press Escape to dismiss a temporary preview. For video, use Play and the timeline. Playback depends on your installed codecs.
 
-On Windows, press **Ctrl+F** again in Search to include subfolders, even before you type. **Ctrl+Backspace** removes the previous word. Press **Ctrl+J** to show or hide Transfers while work continues.
-
-**Measure folders.** Select the folders to measure, or clear the selection to measure all listed folders. Choose **Calculate folder sizes** under **View → File tools** on Windows, **Actions** on macOS or the top-right menu on Ubuntu. Refresh clears the measurements.
+**Measure folders.** Select the folders to measure, or clear the selection to measure all listed folders. Choose **Calculate folder sizes** under **View → File tools** on Windows and Ubuntu or **Actions** on macOS.
 
 ## Make Fern yours
 
@@ -108,21 +108,21 @@ On Windows, press **Ctrl+F** again in Search to include subfolders, even before 
 
 - **Windows** — Press `Ctrl+,` to open **Settings**. In **Shortcuts**, search for an action, click its row and press the new keys.
 - **macOS** — Press `⌘,` to open **Settings**, then choose **Keyboard Shortcuts**.
-- **Ubuntu** — Press `Ctrl+,` to edit shortcuts. Change colors with the **Theme** picker and enable **Restore tabs at startup** in the top-right menu.
+- **Ubuntu** — Press `Ctrl+,` to open **Settings**. Choose a theme and text size, restore tabs at startup or search for an action in **Shortcuts**.
 
-### Working across folders on Windows and macOS
+### Working across folders
 
-| Action | Windows | macOS |
+| Action | Windows and Ubuntu | macOS |
 | --- | --- | --- |
 | Open a second folder pane | Ctrl+Shift+Y | ⇧⌘Y |
 | Add selected items to the file shelf | Ctrl+Shift+S | ⇧⌘S |
 | Show or hide the shelf | Alt+S | ⌥⌘S |
 | Preview a bulk rename | Ctrl+Shift+R | ⌥⌘R |
-| View transfers | Ctrl+J | ⌘J |
+| Show or hide Transfers | Ctrl+J | ⌘J |
 | Browse an archive | Ctrl+Shift+O | ⇧⌘O |
 | Extract selected archive entries | Ctrl+Shift+E | ⇧⌘E |
 
-Use **Compare folders** to check names, sizes and modification times. Matching metadata alone cannot establish that two files have identical contents. The shelf holds items for the current window. To return to a tab layout or reuse a filter, choose **View → Workspaces and searches**.
+Hiding Transfers keeps active jobs running. Use **Compare folders** to check names, sizes and modification times. Matching metadata alone cannot establish that two files have identical contents. The shelf holds items for the current window. To return to a tab layout or reuse a filter, choose **View → Workspaces and searches**.
 
 <details>
 <summary>Windows changes in 0.3.2</summary>
@@ -142,6 +142,6 @@ Use **Compare folders** to check names, sizes and modification times. Matching m
 
 Search [existing issues](https://github.com/Tapoozz/Fern-Releases/issues) before [reporting a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) or [suggesting a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml). Include your Fern version, operating system and steps to reproduce the issue. Reports are public. Remove names, personal paths and sensitive screenshots.
 
-On Windows 0.3.4, open **View → Crash reports** to review recent errors. Fern sends nothing automatically. **Copy report** puts the displayed summary on your clipboard. Check it for personal information before posting.
+Open **View → Crash reports** to review recent errors. Choose **Copy report** on Windows, **Copy Summary** on Mac or **Copy reports** on Ubuntu. Fern sends nothing automatically. Check the summary for personal information before posting.
 
 Fern’s application source is private. GitHub’s automatic **Source code** archives contain this public guide and repository files. Use the [installer for your system](#download-fern) to run Fern.

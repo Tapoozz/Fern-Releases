@@ -31,5 +31,5 @@ body:
     id: crash_summary
     attributes:
       label: Crash summary (optional)
-      description: On Windows 0.3.4 or later, open View → Crash reports and choose Copy report. Review the text before sharing it here. This issue is public.
+      description: In Fern 0.3.4 or later, open View → Crash reports. Choose Copy report on Windows, Copy Summary on Mac or Copy reports on Ubuntu. Review the text first. This issue is public.
       render: text
