@@ -6,15 +6,15 @@ Fern is a desktop file manager for Windows, macOS and Linux. Keep folders open i
 
 **Free during beta.** No account, subscription or activation required.
 
-[0.3.3 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.3) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+[Windows 0.3.4 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
 ## Download Fern
 
-**Fern 0.3.3** brings the Leaf fold icon to all three desktops. See the [previous release](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.2) for older downloads.
+**Windows 0.3.4** improves downloaded file previews, video playback and tab handling. macOS and Ubuntu remain on [0.3.3](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.3).
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
-| [Windows x64](#windows) | 0.3.3 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-windows-x64-setup.exe.sha256) |
+| [Windows x64](#windows) | 0.3.4 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe.sha256) |
 | [macOS 13 or later · Apple Silicon](#macos) | 0.3.3 | [Mac disk image (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-macos-arm64.dmg.sha256) |
 | [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.3 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.3/Fern-v0.3.3-linux-amd64.deb.sha256) |
 
@@ -32,10 +32,10 @@ Save the installer and its matching `.sha256` file in the same folder. Open a te
 1. In PowerShell, run the command below. Compare the result with the first value in the checksum file. Uppercase and lowercase letters are equivalent.
 
    ```powershell
-   (Get-FileHash .\Fern-v0.3.3-windows-x64-setup.exe -Algorithm SHA256).Hash
+   (Get-FileHash .\Fern-v0.3.4-windows-x64-setup.exe -Algorithm SHA256).Hash
    ```
 
-2. If an older ZIP copy opens your folders by default, restore the previous defaults in that copy under **View → Folder defaults** before switching. Keep the old executable until you finish.
+2. If an older ZIP copy opens your folders by default, restore the previous defaults in that copy under **View → Preferences → Folder defaults** before switching. Keep the old executable until you finish.
 3. Close Fern and run the installer. It installs for your account in `%LOCALAPPDATA%\Programs\Fern`. Choose Start menu and desktop shortcuts separately.
 
 Opening folders and drives with Fern is optional and requires confirmation. Windows may still use File Explorer for Win+E and certain system locations.
@@ -98,6 +98,8 @@ Open **Fern** from the applications menu or run `fern` in a terminal. To open a 
 
 **Preview a file.** Select a file and press Space. On Windows and macOS this temporarily toggles the preview pane. On Ubuntu it expands the preview. Press Escape to return to the previous layout. Drag the divider to resize the pane. For video, use Play and the timeline. Playback depends on your installed codecs.
 
+On Windows, press **Ctrl+F** again in Search to include subfolders, even before you type. **Ctrl+Backspace** removes the previous word. Press **Ctrl+J** to show or hide Transfers while work continues.
+
 **Measure folders.** Select the folders to measure, or clear the selection to measure all listed folders. Choose **Calculate folder sizes** under **View → File tools** on Windows, **Actions** on macOS or the top-right menu on Ubuntu. Refresh clears the measurements.
 
 ## Make Fern yours
@@ -130,7 +132,8 @@ Use **Compare folders** to check names, sizes and modification times. Matching m
 - Drag Details headings to reorder them. Double-click a column boundary to fit its contents.
 - Search ranks closer matches first and highlights matching letters.
 - Space and the toolbar preview share the same width. Use the header button to expand the pane. Double-click the divider to reset its width.
-- Preview images with zoom, pan and rotation while leaving the original file untouched. Video and audio use Windows Media Foundation.
+- Preview supported local PDF, PNG and MP4 downloads without removing their internet marks. Use the arrows to turn PDF pages or Ctrl+scroll to zoom.
+- Preview images with zoom, pan and rotation while leaving the original file untouched. Video and audio use Windows Media Foundation in a separate process. If a player stops unexpectedly, select another clip to start a fresh player.
 - Browse supported archives with the file’s context menu. Available formats depend on the Windows archive handlers.
 
 </details>
@@ -138,5 +141,7 @@ Use **Compare folders** to check names, sizes and modification times. Matching m
 ## Feedback
 
 Search [existing issues](https://github.com/Tapoozz/Fern-Releases/issues) before [reporting a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) or [suggesting a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml). Include your Fern version, operating system and steps to reproduce the issue. Reports are public. Remove names, personal paths and sensitive screenshots.
+
+On Windows 0.3.4, open **View → Crash reports** to review recent errors. Fern sends nothing automatically. **Copy report** puts the displayed summary on your clipboard. Check it for personal information before posting.
 
 Fern’s application source is private. GitHub’s automatic **Source code** archives contain this public guide and repository files. Use the [installer for your system](#download-fern) to run Fern.

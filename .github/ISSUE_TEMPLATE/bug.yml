@@ -10,7 +10,7 @@ body:
     attributes:
       label: Fern version and operating system
       description: Include your Windows, macOS or Linux version and processor type if known.
-      placeholder: Fern 0.3.2 on Ubuntu 24.04 amd64
+      placeholder: Fern 0.3.4 on Windows 11 x64
     validations:
       required: true
   - type: textarea
@@ -24,5 +24,12 @@ body:
     id: result
     attributes:
       label: What happened and what did you expect?
+      description: For a preview problem, include the file type, where it came from and whether you saw an error. Keep private files and names out of the report.
     validations:
       required: true
+  - type: textarea
+    id: crash_summary
+    attributes:
+      label: Crash summary (optional)
+      description: On Windows 0.3.4 or later, open View → Crash reports and choose Copy report. Review the text before sharing it here. This issue is public.
+      render: text
