@@ -10,7 +10,7 @@ body:
     attributes:
       label: Fern version and operating system
       description: Include your Windows, macOS or Linux version and processor type if known.
-      placeholder: Fern 0.3.4 on Windows 11 x64
+      placeholder: Fern 0.3.5 on Windows 11 x64
     validations:
       required: true
   - type: textarea

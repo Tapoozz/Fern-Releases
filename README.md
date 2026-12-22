@@ -6,10 +6,10 @@
 
 ### The file manager built in Rust that fits on a floppy disk.
 
-Opens a folder **6.7× faster than File Explorer** in our test.<br>
-Tabs, split view, instant filtering and video previews in a **970 KB** installer.
+Opens a folder **6.7× faster than File Explorer** in our Windows 0.3.4 test.<br>
+Tabs, split view, instant filtering and video previews in a **973 KB** Windows installer.
 
-**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)** · **[Ubuntu](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb)**
+**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.5/Fern-v0.3.5-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)** · **[Ubuntu](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb)**
 
 Free during beta. No account, subscription or activation.<br>
 <sub>The Windows installer is unsigned. The macOS and Ubuntu builds are experimental. <a href="#get-started">Setup guide</a></sub>
@@ -28,7 +28,7 @@ Free during beta. No account, subscription or activation.<br>
   </tr>
 </table>
 
-<sub>Fern 0.3.4 on Windows 11 with an Intel Core i5-13400F. <a href="#how-we-measured">How we measured</a></sub>
+<sub>Screenshot and measurements from Fern 0.3.4 on Windows 11 with an Intel Core i5-13400F. <a href="#how-we-measured">How we measured</a></sub>
 
 </div>
 
@@ -64,7 +64,7 @@ These apps differ in features and packaging, so size is only one part of the pic
 - **Built in Rust.** The Windows app is Rust from the window down, and the same Rust filter engine finds your files on all three platforms. The codebase holds about 70,000 lines of Rust, tests included.
 - **Native on every desktop.** Win32 on Windows, SwiftUI on macOS and GTK on Linux. No Electron.
 - **Big folders are fine.** Going from 23 items to 100,000 files adds 17 ms before the first rows appear.
-- **Tested hard.** 618 automated Rust tests pass on Windows for 0.3.4.
+- **Tested on Windows.** All 622 standard Rust tests passed for 0.3.5.
 - **Private.** Fern sends nothing automatically. Crash reports stay on your computer until you choose to share one.
 
 ### Open 100,000 files, then find one day
@@ -72,7 +72,7 @@ These apps differ in features and packaging, so size is only one part of the pic
 <img src="assets/fern-big-light.webp#gh-light-mode-only" width="900" alt="Animation of Fern opening a folder of 100,000 weather readings, scrolling, jumping to the last file and filtering the list by typing a date">
 <img src="assets/fern-big-dark.webp#gh-dark-mode-only" width="900" alt="Animation of Fern opening a folder of 100,000 weather readings, scrolling, jumping to the last file and filtering the list by typing a date">
 
-<sub>Fern 0.3.4 on Windows, recorded in real time. The captions below the window show each key or action.</sub>
+<sub>All four demos show Fern 0.3.4 on Windows. The captions below the window show each key or action.</sub>
 
 ## What you can do
 
@@ -109,15 +109,15 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 ## Download Fern
 
-**Fern 0.3.4** is available on all three platforms.
+**Windows 0.3.5** makes scrolling and opening Preview smoother in large searches. It also fixes drawing glitches when Split view opens. **macOS and Ubuntu remain on 0.3.4**.
 
 **Mac keyboard fix** · After you double-click a folder, you can use the arrow keys immediately, even while files are loading. If you installed the original Mac 0.3.4, download the updated DMG below and replace your copy. The app still shows 0.3.4.
 
-[0.3.4 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+[Windows 0.3.5 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.5) · [Mac and Ubuntu 0.3.4 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
-| [Windows x64](#windows) | 0.3.4 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe.sha256) |
+| [Windows x64](#windows) | 0.3.5 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.5/Fern-v0.3.5-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.5/Fern-v0.3.5-windows-x64-setup.exe.sha256) |
 | [macOS 13 or later · Apple Silicon](#macos) | 0.3.4 | [Mac keyboard fix (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg.sha256) |
 | [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.4 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb.sha256) |
 
@@ -135,7 +135,7 @@ Save the installer and its matching `.sha256` file in the same folder. Open a te
 1. In PowerShell, run the command below. Compare the result with the first value in the checksum file. Uppercase and lowercase letters are equivalent.
 
    ```powershell
-   (Get-FileHash .\Fern-v0.3.4-windows-x64-setup.exe -Algorithm SHA256).Hash
+   (Get-FileHash .\Fern-v0.3.5-windows-x64-setup.exe -Algorithm SHA256).Hash
    ```
 
 2. If an older ZIP copy opens your folders by default, restore the previous defaults in that copy under **View → Preferences → Folder defaults** before switching. Keep the old executable until you finish.
@@ -258,7 +258,7 @@ Fern started a new process every time. File Explorer opened a new window from th
 
 **Memory.** Fern used 4.3 MB of private memory in the small folder and 29 MB with 100,000 files, read 6 seconds after launch. Private memory leaves out pages Windows can share between apps. The total working set was about 37 MB and 62 MB. Previews use more. These figures use Task Manager’s units (1 MB = 1,048,576 bytes). We left File Explorer out because it shares its process with the desktop and taskbar.
 
-**Download size.** We read the file sizes reported by each publisher’s server. Fern’s setup file is 970,110 bytes. Download sizes use 1 MB = 1,000,000 bytes.
+**Download size.** We read the file sizes reported by each publisher’s server. Fern’s 0.3.4 setup file was 970,110 bytes. The new 0.3.5 installer is 972,578 bytes. Download sizes use 1 MB = 1,000,000 bytes.
 
 ## Feedback
 
