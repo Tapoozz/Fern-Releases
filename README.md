@@ -1,16 +1,95 @@
-<img align="right" src="assets/fern.png" width="80" height="80" alt="">
+<div align="center">
+
+<img src="assets/fern.png" width="112" height="112" alt="Fern icon">
 
 # Fern
 
-Fern is a desktop file manager for Windows, macOS and Linux. Keep folders open in tabs, filter files as you type and watch a video or read a document without leaving the file list.
+### The file manager built in Rust that fits on a floppy disk.
 
-**Free during beta.** No account, subscription or activation required.
+Opens a folder **6.7× faster than File Explorer** in our test.<br>
+Tabs, split view, instant filtering and video previews in a **970 KB** installer.
 
-[0.3.4 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64.dmg)** · **[Ubuntu](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb)**
+
+Free during beta. No account, subscription or activation.<br>
+<sub>The Windows installer is unsigned. The macOS and Ubuntu builds are experimental. <a href="#get-started">Setup guide</a></sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-dark.png">
+  <img src="assets/fern-light.png" width="900" alt="Fern on Windows with three folder tabs, a file list and a docked preview of the selected photo">
+</picture>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><h2>184 ms</h2>from launch to<br>files on screen</td>
+    <td align="center" width="220"><h2>201 ms</h2>the same launch, into a<br>folder of 100,000 files</td>
+    <td align="center" width="220"><h2>4.3 MB</h2>private memory<br>with a folder open</td>
+    <td align="center" width="220"><h2>970 KB</h2>complete Windows<br>installer</td>
+  </tr>
+</table>
+
+<sub>Fern 0.3.4 on Windows 11 with an Intel Core i5-13400F. <a href="#how-we-measured">How we measured</a></sub>
+
+</div>
+
+## Fern vs. the rest
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/speed-dark.svg">
+  <img src="assets/speed-light.svg" width="900" alt="Bar chart of time to open a folder. Fern takes 184 ms and File Explorer 1,242 ms with 23 items. With 100,000 files, Fern takes 201 ms and File Explorer 1,528 ms.">
+</picture>
+
+| Time to open | Fern | File Explorer | Difference |
+| --- | ---: | ---: | ---: |
+| Folder with 23 items | **184 ms** | 1,242 ms | **6.7× faster** |
+| Folder with 100,000 files | **201 ms** | 1,528 ms | **7.6× faster** |
+
+Fern’s slowest timed launch was 216 ms. File Explorer’s fastest was 1,200 ms.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/size-dark.svg">
+  <img src="assets/size-light.svg" width="900" alt="Bar chart of Windows download sizes. Fern 0.97 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
+</picture>
+
+| Windows download | Size | Compared with Fern |
+| --- | ---: | ---: |
+| **Fern 0.3.4** installer | **0.97 MB** | |
+| Explorer++ 1.4.0 ZIP | 2.4 MB | 2.5× the size |
+| File Pilot 0.8.5 app | 2.6 MB | 2.7× the size |
+| XYplorer ZIP | 6.7 MB | 6.9× the size |
+| Total Commander 64-bit installer | 7.5 MB | 7.7× the size |
+| Double Commander 1.2.12 installer | 10.6 MB | 11× the size |
+| OneCommander 3.108 installer | 69.1 MB | 71× the size |
+
+These apps differ in features and packaging, so size is only one part of the picture. We timed Fern against File Explorer only.
+
+## Why it feels fast
+
+- **Built in Rust.** The Windows app is Rust from the window down, and the same Rust filter engine finds your files on all three platforms. The codebase holds about 70,000 lines of Rust, tests included.
+- **Native on every desktop.** Win32 on Windows, SwiftUI on macOS and GTK on Linux. No Electron.
+- **Big folders are fine.** Going from 23 items to 100,000 files adds 17 ms before the first rows appear.
+- **Tested hard.** 618 automated Rust tests pass on Windows for 0.3.4.
+- **Private.** Fern sends nothing automatically. Crash reports stay on your computer until you choose to share one.
+
+## What you can do
+
+| Feature | In practice |
+| --- | --- |
+| **Filter as you type** | Try `ext:jpg,png`, `modified:today` or `type:video size:>100mb`. Press Ctrl+F twice to include subfolders. |
+| **Press Space to preview** | Watch a video, zoom into a photo, or read code and documents beside your files. |
+| **Work in two folders** | Open split view, compare both sides and copy across. |
+| **Collect files on a shelf** | Pick items up from several folders, then copy them together. |
+| **Rename in bulk** | See every new name before anything changes. |
+| **Look inside archives** | Browse the contents and extract only what you need. |
+| **Make it yours** | Six light and dark themes, plus keyboard shortcuts you can edit. |
 
 ## Download Fern
 
-**Fern 0.3.4** is available on all three platforms. Press **Ctrl+F** twice (**⌘F** twice on Mac) to search inside subfolders. Press **Space** to preview a file without leaving the list.
+**Fern 0.3.4** is available on all three platforms.
+
+[0.3.4 release notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
@@ -137,6 +216,25 @@ Hiding Transfers keeps active jobs running. Use **Compare folders** to check nam
 - Browse supported archives with the file’s context menu. Available formats depend on the Windows archive handlers.
 
 </details>
+
+## How we measured
+
+These results come from one PC, so expect yours to differ. We built the 0.3.4 source as an isolated release copy and tested it on Windows 11 with an Intel Core i5-13400F on December 22, 2026.
+
+**Opening a folder.** One script timed both apps from the launch command until at least 90% of the file list’s text and icons matched the finished screen. We took turns between the apps and discarded the first round. The results are medians.
+
+| Folder | App | Median | Range | Launches |
+| --- | --- | ---: | ---: | ---: |
+| 20 files and 3 folders | Fern | 184 ms | 169–200 ms | 10 |
+| 20 files and 3 folders | File Explorer | 1,242 ms | 1,200–1,288 ms | 10 |
+| 100,000 empty files | Fern | 201 ms | 184–216 ms | 6 |
+| 100,000 empty files | File Explorer | 1,528 ms | 1,496–1,840 ms | 6 |
+
+Fern started a new process every time. File Explorer opened a new window from the process Windows keeps running. Each app used its own default window size. The first launch of a new Fern build is slower. In very large folders, more rows can keep loading after the first ones appear.
+
+**Memory.** Fern used 4.3 MB of private memory in the small folder and 29 MB with 100,000 files, read 6 seconds after launch. Private memory leaves out pages Windows can share between apps. The total working set was about 37 MB and 62 MB. Previews use more. These figures use Task Manager’s units (1 MB = 1,048,576 bytes). We left File Explorer out because it shares its process with the desktop and taskbar.
+
+**Download size.** We read the file sizes reported by each publisher’s server. Fern’s setup file is 970,110 bytes. Download sizes use 1 MB = 1,000,000 bytes.
 
 ## Feedback
 

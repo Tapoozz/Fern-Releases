@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" width="900" height="324" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><title>Time to open a folder</title><desc>Fern 184 ms and File Explorer 1,242 ms with 23 items. Fern 201 ms and File Explorer 1,528 ms with 100,000 files.</desc><rect width="900" height="324" rx="8" fill="#0d1117" stroke="#3d444d"/><text x="24" y="38" font-size="20" font-weight="700" fill="#f0f6fc">Time to open a folder</text><text x="24" y="62" font-size="14" fill="#9198a1">Milliseconds from launch to the file list on screen. Shorter is better.</text><text x="24" y="106" font-size="14" font-weight="600" fill="#f0f6fc">Folder with 23 items</text>
+<text x="178" y="137" text-anchor="end" font-size="14" font-weight="600" fill="#f0f6fc">Fern</text>
+<path fill="#2f9e86" d="M190 122h67.0q4 0 4 4v12q0 4 -4 4h-67.0z"/>
+<text x="271.0" y="137" font-size="14" font-weight="700" fill="#f0f6fc">184 ms</text>
+<text x="178" y="171" text-anchor="end" font-size="14" font-weight="400" fill="#9198a1">File Explorer</text>
+<path fill="#59636e" d="M190 156h475.6q4 0 4 4v12q0 4 -4 4h-475.6z"/>
+<text x="679.6" y="171" font-size="14" font-weight="400" fill="#f0f6fc">1,242 ms</text>
+
+<text x="24" y="218" font-size="14" font-weight="600" fill="#f0f6fc">Folder with 100,000 files</text>
+<text x="178" y="249" text-anchor="end" font-size="14" font-weight="600" fill="#f0f6fc">Fern</text>
+<path fill="#2f9e86" d="M190 234h73.6q4 0 4 4v12q0 4 -4 4h-73.6z"/>
+<text x="277.6" y="249" font-size="14" font-weight="700" fill="#f0f6fc">201 ms</text>
+<text x="178" y="283" text-anchor="end" font-size="14" font-weight="400" fill="#9198a1">File Explorer</text>
+<path fill="#59636e" d="M190 268h586.0q4 0 4 4v12q0 4 -4 4h-586.0z"/>
+<text x="790.0" y="283" font-size="14" font-weight="400" fill="#f0f6fc">1,528 ms</text>
+</svg>
