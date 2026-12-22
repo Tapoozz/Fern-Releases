@@ -14,10 +14,8 @@ Tabs, split view, instant filtering and video previews in a **970 KB** installer
 Free during beta. No account, subscription or activation.<br>
 <sub>The Windows installer is unsigned. The macOS and Ubuntu builds are experimental. <a href="#get-started">Setup guide</a></sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-dark.png">
-  <img src="assets/fern-light.png" width="900" alt="Fern on Windows with three folder tabs, a file list and a docked preview of the selected photo">
-</picture>
+<img src="assets/fern-light.png#gh-light-mode-only" width="900" alt="Fern on Windows with three folder tabs, a file list and a docked preview of the selected photo">
+<img src="assets/fern-dark.png#gh-dark-mode-only" width="900" alt="Fern on Windows with three folder tabs, a file list and a docked preview of the selected photo">
 
 <br>
 
@@ -36,10 +34,8 @@ Free during beta. No account, subscription or activation.<br>
 
 ## Fern vs. the rest
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/speed-dark.svg">
-  <img src="assets/speed-light.svg" width="900" alt="Bar chart of time to open a folder. Fern takes 184 ms and File Explorer 1,242 ms with 23 items. With 100,000 files, Fern takes 201 ms and File Explorer 1,528 ms.">
-</picture>
+<img src="assets/speed-light.svg#gh-light-mode-only" width="900" alt="Bar chart of time to open a folder. Fern takes 184 ms and File Explorer 1,242 ms with 23 items. With 100,000 files, Fern takes 201 ms and File Explorer 1,528 ms.">
+<img src="assets/speed-dark.svg#gh-dark-mode-only" width="900" alt="Bar chart of time to open a folder. Fern takes 184 ms and File Explorer 1,242 ms with 23 items. With 100,000 files, Fern takes 201 ms and File Explorer 1,528 ms.">
 
 | Time to open | Fern | File Explorer | Difference |
 | --- | ---: | ---: | ---: |
@@ -48,10 +44,8 @@ Free during beta. No account, subscription or activation.<br>
 
 Fern’s slowest timed launch was 216 ms. File Explorer’s fastest was 1,200 ms.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/size-dark.svg">
-  <img src="assets/size-light.svg" width="900" alt="Bar chart of Windows download sizes. Fern 0.97 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
-</picture>
+<img src="assets/size-light.svg#gh-light-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 0.97 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
+<img src="assets/size-dark.svg#gh-dark-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 0.97 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
 
 | Windows download | Size | Compared with Fern |
 | --- | ---: | ---: |
@@ -75,10 +69,8 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 ### Open 100,000 files, then find one day
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-big-dark.webp">
-  <img src="assets/fern-big-light.webp" width="900" alt="Animation of Fern opening a folder of 100,000 weather readings, scrolling, jumping to the last file and filtering the list by typing a date">
-</picture>
+<img src="assets/fern-big-light.webp#gh-light-mode-only" width="900" alt="Animation of Fern opening a folder of 100,000 weather readings, scrolling, jumping to the last file and filtering the list by typing a date">
+<img src="assets/fern-big-dark.webp#gh-dark-mode-only" width="900" alt="Animation of Fern opening a folder of 100,000 weather readings, scrolling, jumping to the last file and filtering the list by typing a date">
 
 <sub>Fern 0.3.4 on Windows, recorded in real time. The captions below the window show each key or action.</sub>
 
@@ -96,28 +88,22 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 ### Find files as you type
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-search-dark.webp">
-  <img src="assets/fern-search-light.webp" width="900" alt="Animation of Fern searching a photo folder for ext:jpg, including subfolders, then narrowing 17 photos to two by typing high">
-</picture>
+<img src="assets/fern-search-light.webp#gh-light-mode-only" width="900" alt="Animation of Fern searching a photo folder for ext:jpg, including subfolders, then narrowing 17 photos to two by typing high">
+<img src="assets/fern-search-dark.webp#gh-dark-mode-only" width="900" alt="Animation of Fern searching a photo folder for ext:jpg, including subfolders, then narrowing 17 photos to two by typing high">
 
 <sub>Filter by file type, press Ctrl+F again to include subfolders, then keep typing to narrow the results.</sub>
 
 ### Preview photos and videos with Space
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-preview-dark.webp">
-  <img src="assets/fern-preview-light.webp" width="900" alt="Animation of Fern previewing landscape photos one after another, playing a video in the preview pane and closing the pane">
-</picture>
+<img src="assets/fern-preview-light.webp#gh-light-mode-only" width="900" alt="Animation of Fern previewing landscape photos one after another, playing a video in the preview pane and closing the pane">
+<img src="assets/fern-preview-dark.webp#gh-dark-mode-only" width="900" alt="Animation of Fern previewing landscape photos one after another, playing a video in the preview pane and closing the pane">
 
 <sub>Press Space to open the pane, use the arrow keys to move between files and play video without leaving the folder.</sub>
 
 ### Copy between two folders
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-split-dark.webp">
-  <img src="assets/fern-split-light.webp" width="900" alt="Animation of Fern in split view with a photo folder on the left, copying all 13 files into an empty Backup folder on the right">
-</picture>
+<img src="assets/fern-split-light.webp#gh-light-mode-only" width="900" alt="Animation of Fern in split view with a photo folder on the left, copying all 13 files into an empty Backup folder on the right">
+<img src="assets/fern-split-dark.webp#gh-dark-mode-only" width="900" alt="Animation of Fern in split view with a photo folder on the left, copying all 13 files into an empty Backup folder on the right">
 
 <sub>Split view keeps both folders on screen. Fern shows where the files are going before it copies them.</sub>
 
