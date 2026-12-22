@@ -73,6 +73,15 @@ These apps differ in features and packaging, so size is only one part of the pic
 - **Tested hard.** 618 automated Rust tests pass on Windows for 0.3.4.
 - **Private.** Fern sends nothing automatically. Crash reports stay on your computer until you choose to share one.
 
+### Open 100,000 files, then find one day
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-big-dark.webp">
+  <img src="assets/fern-big-light.webp" width="900" alt="Animation of Fern opening a folder of 100,000 weather readings, scrolling, jumping to the last file and filtering the list by typing a date">
+</picture>
+
+<sub>Fern 0.3.4 on Windows, recorded in real time. The captions below the window show each key or action.</sub>
+
 ## What you can do
 
 | Feature | In practice |
@@ -84,6 +93,33 @@ These apps differ in features and packaging, so size is only one part of the pic
 | **Rename in bulk** | See every new name before anything changes. |
 | **Look inside archives** | Browse the contents and extract only what you need. |
 | **Make it yours** | Six light and dark themes, plus keyboard shortcuts you can edit. |
+
+### Find files as you type
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-search-dark.webp">
+  <img src="assets/fern-search-light.webp" width="900" alt="Animation of Fern searching a photo folder for ext:jpg, including subfolders, then narrowing 17 photos to two by typing high">
+</picture>
+
+<sub>Filter by file type, press Ctrl+F again to include subfolders, then keep typing to narrow the results.</sub>
+
+### Preview photos and videos with Space
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-preview-dark.webp">
+  <img src="assets/fern-preview-light.webp" width="900" alt="Animation of Fern previewing landscape photos one after another, playing a video in the preview pane and closing the pane">
+</picture>
+
+<sub>Press Space to open the pane, use the arrow keys to move between files and play video without leaving the folder.</sub>
+
+### Copy between two folders
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fern-split-dark.webp">
+  <img src="assets/fern-split-light.webp" width="900" alt="Animation of Fern in split view with a photo folder on the left, copying all 13 files into an empty Backup folder on the right">
+</picture>
+
+<sub>Split view keeps both folders on screen. Fern shows where the files are going before it copies them.</sub>
 
 ## Download Fern
 
