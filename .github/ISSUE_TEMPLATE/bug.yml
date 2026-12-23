@@ -9,7 +9,7 @@ body:
     id: versions
     attributes:
       label: Fern version and operating system
-      description: Include your Windows, macOS or Linux version and processor type if known.
+      description: Include your Windows or macOS version and processor type if known.
       placeholder: Fern 0.3.5 on Windows 11 x64
     validations:
       required: true
@@ -31,5 +31,5 @@ body:
     id: crash_summary
     attributes:
       label: Crash summary (optional)
-      description: In Fern 0.3.4 or later, open View → Crash reports. Choose Copy report on Windows, Copy Summary on Mac or Copy reports on Ubuntu. Review the text first. This issue is public.
+      description: In Fern 0.3.4 or later, open View → Crash reports. Choose Copy report on Windows or Copy Summary on Mac. Review the text first. This issue is public.
       render: text

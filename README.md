@@ -9,10 +9,10 @@
 Opens a folder **6.7× faster than File Explorer** in our Windows 0.3.4 test.<br>
 Tabs, split view, instant filtering and video previews in a **973 KB** Windows installer.
 
-**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.5/Fern-v0.3.5-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)** · **[Ubuntu](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb)**
+**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.5/Fern-v0.3.5-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)**
 
 Free during beta. No account, subscription or activation.<br>
-<sub>The Windows installer is unsigned. The macOS and Ubuntu builds are experimental. <a href="#get-started">Setup guide</a></sub>
+<sub>The Windows installer is unsigned. The macOS build is experimental. <a href="#get-started">Setup guide</a></sub>
 
 <img src="assets/fern-light.png#gh-light-mode-only" width="900" alt="Fern on Windows with three folder tabs, a file list and a docked preview of the selected photo">
 <img src="assets/fern-dark.png#gh-dark-mode-only" width="900" alt="Fern on Windows with three folder tabs, a file list and a docked preview of the selected photo">
@@ -61,8 +61,8 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 ## Why it feels fast
 
-- **Built in Rust.** The Windows app is Rust from the window down, and the same Rust filter engine finds your files on all three platforms. The codebase holds about 70,000 lines of Rust, tests included.
-- **Native on every desktop.** Win32 on Windows, SwiftUI on macOS and GTK on Linux. No Electron.
+- **Built in Rust.** The Windows app is Rust from the window down, and the same Rust filter engine finds your files on Windows and macOS. The codebase holds about 70,000 lines of Rust, tests included.
+- **Native on both desktops.** Win32 on Windows and SwiftUI on macOS. No Electron.
 - **Big folders are fine.** Going from 23 items to 100,000 files adds 17 ms before the first rows appear.
 - **Tested on Windows.** All 622 standard Rust tests passed for 0.3.5.
 - **Private.** Fern sends nothing automatically. Crash reports stay on your computer until you choose to share one.
@@ -109,19 +109,18 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 ## Download Fern
 
-**Windows 0.3.5** makes scrolling and opening Preview smoother in large searches. It also fixes drawing glitches when Split view opens. **macOS and Ubuntu remain on 0.3.4**.
+**Windows 0.3.5** makes scrolling and opening Preview smoother in large searches. It also fixes drawing glitches when Split view opens. **macOS remains on 0.3.4**.
 
 **Mac keyboard fix** · After you double-click a folder, you can use the arrow keys immediately, even while files are loading. If you installed the original Mac 0.3.4, download the updated DMG below and replace your copy. The app still shows 0.3.4.
 
-[Windows 0.3.5 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.5) · [Mac and Ubuntu 0.3.4 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+[Windows 0.3.5 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.5) · [Mac 0.3.4 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
 | [Windows x64](#windows) | 0.3.5 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.5/Fern-v0.3.5-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.5/Fern-v0.3.5-windows-x64-setup.exe.sha256) |
 | [macOS 13 or later · Apple Silicon](#macos) | 0.3.4 | [Mac keyboard fix (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg.sha256) |
-| [Ubuntu 24.04 LTS · x86-64](#ubuntu) | 0.3.4 | [Ubuntu package (.deb)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-linux-amd64.deb.sha256) |
 
-The Mac and Ubuntu builds are **experimental**. The Windows installer is **unsigned**.
+The Mac build is **experimental**. The Windows installer is **unsigned**.
 
 > [!WARNING]
 > **macOS may block Fern from opening.** The app is ad hoc signed and lacks Apple Developer ID signing and notarization. Gatekeeper may say it can’t verify the developer. [Apple’s guide to opening downloaded apps](https://support.apple.com/en-us/102445)
@@ -168,27 +167,9 @@ shasum -a 256 -c Fern-v0.3.4-macos-arm64-keyboard-fix.dmg.sha256
 
 Finder may add a background to the app icon. On macOS 26, Finder may remain the default folder viewer. You can enable **Open in Fern** and use **Services → Open in Fern** in Finder. Before removing Fern, use **Undo Setup** if you enabled integrations. Then quit Fern and move the app to the Trash.
 
-### Ubuntu
-
-The package targets **Ubuntu 24.04 LTS on x86-64 (amd64)**. Check the download first.
-
-```sh
-sha256sum -c Fern-v0.3.4-linux-amd64.deb.sha256
-```
-
-Once the check reports `OK`, close Fern. Use the same APT command to install or upgrade. Your files and preferences stay in place.
-
-```sh
-sudo apt install ./Fern-v0.3.4-linux-amd64.deb
-```
-
-For H.264 video playback, install `gstreamer1.0-libav` if your system skipped recommended packages.
-
-Open **Fern** from the applications menu or run `fern` in a terminal. To open a specific folder, use `fern "$HOME/Downloads"`. Your default file manager stays the same. Run `sudo apt remove fern` to uninstall while keeping your files and preferences.
-
 ## Try these shortcuts
 
-| Action | Windows and Ubuntu | macOS |
+| Action | Windows | macOS |
 | --- | --- | --- |
 | Filter the current folder | Ctrl+F | ⌘F |
 | Jump to a folder | Ctrl+G | ⌘G |
@@ -199,11 +180,11 @@ Open **Fern** from the applications menu or run `fern` in a terminal. To open a 
 | Preview the selection | Space | Space |
 | Toggle the docked preview | Alt+P | ⌥⌘P |
 
-**Find a file.** Try `ext:jpg,png`, `modified:today` or `type:video size:>100mb`. Repeat the Search shortcut to include subfolders and keep your query. You can also press Enter or Return in the search field. Ctrl+Backspace on Windows and Ubuntu or Option+Delete on Mac removes the previous word. Escape clears the search.
+**Find a file.** Try `ext:jpg,png`, `modified:today` or `type:video size:>100mb`. Repeat the Search shortcut to include subfolders and keep your query. You can also press Enter or Return in the search field. Ctrl+Backspace on Windows or Option+Delete on Mac removes the previous word. Escape clears the search.
 
 **Preview a file.** Select a file and press Space. Drag the divider to resize the pane. Press Escape to dismiss a temporary preview. For video, use Play and the timeline. Playback depends on your installed codecs.
 
-**Measure folders.** Select the folders to measure, or clear the selection to measure all listed folders. Choose **Calculate folder sizes** under **View → File tools** on Windows and Ubuntu or **Actions** on macOS.
+**Measure folders.** Select the folders to measure, or clear the selection to measure all listed folders. Choose **Calculate folder sizes** under **View → File tools** on Windows or **Actions** on macOS.
 
 ## Make Fern yours
 
@@ -211,11 +192,10 @@ Open **Fern** from the applications menu or run `fern` in a terminal. To open a 
 
 - **Windows** — Press `Ctrl+,` to open **Settings**. In **Shortcuts**, search for an action, click its row and press the new keys.
 - **macOS** — Press `⌘,` to open **Settings**, then choose **Keyboard Shortcuts**.
-- **Ubuntu** — Press `Ctrl+,` to open **Settings**. Choose a theme and text size, restore tabs at startup or search for an action in **Shortcuts**.
 
 ### Working across folders
 
-| Action | Windows and Ubuntu | macOS |
+| Action | Windows | macOS |
 | --- | --- | --- |
 | Open a second folder pane | Ctrl+Shift+Y | ⇧⌘Y |
 | Add selected items to the file shelf | Ctrl+Shift+S | ⇧⌘S |
@@ -264,6 +244,6 @@ Fern started a new process every time. File Explorer opened a new window from th
 
 Search [existing issues](https://github.com/Tapoozz/Fern-Releases/issues) before [reporting a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) or [suggesting a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml). Include your Fern version, operating system and steps to reproduce the issue. Reports are public. Remove names, personal paths and sensitive screenshots.
 
-Open **View → Crash reports** to review recent errors. Choose **Copy report** on Windows, **Copy Summary** on Mac or **Copy reports** on Ubuntu. Fern sends nothing automatically. Check the summary for personal information before posting.
+Open **View → Crash reports** to review recent errors. Choose **Copy report** on Windows or **Copy Summary** on Mac. Fern sends nothing automatically. Check the summary for personal information before posting.
 
 Fern’s application source is private. GitHub’s automatic **Source code** archives contain this public guide and repository files. Use the [installer for your system](#download-fern) to run Fern.
