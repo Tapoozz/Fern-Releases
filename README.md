@@ -7,7 +7,7 @@
 ### The file manager built in Rust that fits on a floppy disk.
 
 Opens a folder **6.7× faster than File Explorer** in our Windows 0.3.4 test.<br>
-Tabs, split view, instant filtering and video previews in a **1.05 MB** Windows installer.
+Tabs, split view, instant filtering and video previews in a **1.06 MB** Windows installer.
 
 **[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.6/Fern-v0.3.6-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)**
 
@@ -24,7 +24,7 @@ Free during beta. No account, subscription or activation.<br>
     <td align="center" width="220"><h2>184 ms</h2>from launch to<br>files on screen</td>
     <td align="center" width="220"><h2>201 ms</h2>the same launch, into a<br>folder of 100,000 files</td>
     <td align="center" width="220"><h2>4.3 MB</h2>private memory<br>with a folder open</td>
-    <td align="center" width="220"><h2>1.05 MB</h2>complete Windows<br>installer</td>
+    <td align="center" width="220"><h2>1.06 MB</h2>complete Windows<br>installer</td>
   </tr>
 </table>
 
@@ -44,18 +44,18 @@ Free during beta. No account, subscription or activation.<br>
 
 Fern’s slowest timed launch was 216 ms. File Explorer’s fastest was 1,200 ms.
 
-<img src="assets/size-light.svg#gh-light-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.05 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
-<img src="assets/size-dark.svg#gh-dark-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.05 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
+<img src="assets/size-light.svg#gh-light-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.06 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
+<img src="assets/size-dark.svg#gh-dark-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.06 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
 
 | Windows download | Size | Compared with Fern |
 | --- | ---: | ---: |
-| **Fern 0.3.6** installer | **1.05 MB** | |
+| **Fern 0.3.6** installer | **1.06 MB** | |
 | Explorer++ 1.4.0 ZIP | 2.4 MB | 2.3× the size |
-| File Pilot 0.8.5 app | 2.6 MB | 2.5× the size |
-| XYplorer ZIP | 6.7 MB | 6.4× the size |
+| File Pilot 0.8.5 app | 2.6 MB | 2.4× the size |
+| XYplorer ZIP | 6.7 MB | 6.3× the size |
 | Total Commander 64-bit installer | 7.5 MB | 7.1× the size |
 | Double Commander 1.2.12 installer | 10.6 MB | 10× the size |
-| OneCommander 3.108 installer | 69.1 MB | 66× the size |
+| OneCommander 3.108 installer | 69.1 MB | 65× the size |
 
 These apps differ in features and packaging, so size is only one part of the picture. We timed Fern against File Explorer only.
 
@@ -64,7 +64,7 @@ These apps differ in features and packaging, so size is only one part of the pic
 - **Built in Rust.** The Windows app is Rust from the window down, and the same Rust filter engine finds your files on Windows and macOS. The codebase holds about 70,000 lines of Rust, tests included.
 - **Native on both desktops.** Win32 on Windows and SwiftUI on macOS. No Electron.
 - **Big folders are fine.** Going from 23 items to 100,000 files adds 17 ms before the first rows appear.
-- **Tested on Windows.** All 654 standard Rust tests passed for 0.3.6.
+- **Tested on Windows.** All 672 standard Rust tests passed for 0.3.6.
 - **Private.** Fern sends nothing automatically. Crash reports stay on your computer until you choose to share one.
 
 ### Open 100,000 files, then find one day
@@ -109,7 +109,7 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 ## Download Fern
 
-**Windows 0.3.6** lets you select, rename and delete files right in your search results. A fast double-click no longer starts a rename by mistake. It also starts on PCs without the Visual C++ runtime, where 0.3.5 failed. **macOS remains on 0.3.4**.
+**Windows 0.3.6** lets you select, rename and delete files right in your search results, or extract a ZIP you found. More downloads have a preview, such as text files and JPG pictures. A fast double-click no longer starts a rename by mistake. It also starts on PCs without the Visual C++ runtime, where 0.3.5 failed. **macOS remains on 0.3.4**.
 
 **Mac keyboard fix** · After you double-click a folder, you can use the arrow keys immediately, even while files are loading. If you installed the original Mac 0.3.4, download the updated DMG below and replace your copy. The app still shows 0.3.4.
 
@@ -140,7 +140,7 @@ Save the installer and its matching `.sha256` file in the same folder. Open a te
 2. If an older ZIP copy opens your folders by default, restore the previous defaults in that copy under **View → Preferences → Folder defaults** before switching. Keep the old executable until you finish.
 3. Close Fern and run the installer. It installs for your account in `%LOCALAPPDATA%\Programs\Fern`. Choose Start menu and desktop shortcuts separately.
 
-Opening folders, drives and Win+E with Fern is optional and requires confirmation. Turn it on in setup or later under **View → Preferences → Folder defaults**. If you set folder defaults in an earlier version, tick the box in setup again to add Win+E. Windows may still use File Explorer for certain system locations.
+Opening folders, drives and Win+E with Fern is optional and requires confirmation. Turn it on in setup or later under **View → Preferences → Folder defaults**. If you set folder defaults in an earlier version, tick the box in setup again to add Win+E. Fern then adds a small startup entry, which runs for a moment when you sign in to keep Win+E working. Windows may still use File Explorer for certain system locations.
 
 <details>
 <summary>Update, repair or remove Fern on Windows</summary>
@@ -182,9 +182,9 @@ Finder may add a background to the app icon. On macOS 26, Finder may remain the 
 
 **Find a file.** Try `ext:jpg,png`, `modified:today` or `type:video size:>100mb`. Repeat the Search shortcut to include subfolders and keep your query. You can also press Enter or Return in the search field. Ctrl+Backspace on Windows or Option+Delete on Mac removes the previous word. Escape clears the search.
 
-**Work on what you found.** On Windows, select one or more results with Ctrl or Shift. Press F2 to rename, Delete to delete, or right-click for cut, copy and more. The files stay in their own folders.
+**Work on what you found.** On Windows, select one or more results with Ctrl or Shift. Press F2 to rename, Delete to delete, or right-click for cut, copy and more. The files stay in their own folders. To extract a ZIP you found, right-click it and choose **Show more options → Extract All**.
 
-**Preview a file.** Select a file and press Space. Drag the divider to resize the pane. Press Escape to dismiss a temporary preview. For video, use Play and the timeline. Playback depends on your installed codecs.
+**Preview a file.** Select a file and press Space. Drag the divider to resize the pane. Press Escape to dismiss a temporary preview. For video, use Play and the timeline. Playback depends on your installed codecs. On Windows, downloaded PDFs, MP4 videos, pictures and common text files have a preview too. For other downloads you trust, such as Office files, choose **Properties → Unblock** first.
 
 **Measure folders.** Select the folders to measure, or clear the selection to measure all listed folders. Choose **Calculate folder sizes** under **View → File tools** on Windows or **Actions** on macOS.
 
@@ -240,7 +240,7 @@ Fern started a new process every time. File Explorer opened a new window from th
 
 **Memory.** Fern used 4.3 MB of private memory in the small folder and 29 MB with 100,000 files, read 6 seconds after launch. Private memory leaves out pages Windows can share between apps. The total working set was about 37 MB and 62 MB. Previews use more. These figures use Task Manager’s units (1 MB = 1,048,576 bytes). We left File Explorer out because it shares its process with the desktop and taskbar.
 
-**Download size.** We read the file sizes reported by each publisher’s server. The other apps were checked on December 22, 2026. The Fern 0.3.6 installer is 1,052,518 bytes. Download sizes use 1 MB = 1,000,000 bytes.
+**Download size.** We read the file sizes reported by each publisher’s server. The other apps were checked on December 22, 2026. The Fern 0.3.6 installer is 1,056,667 bytes. Download sizes use 1 MB = 1,000,000 bytes.
 
 ## Feedback
 
