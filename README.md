@@ -7,9 +7,9 @@
 ### The file manager built in Rust that fits on a floppy disk.
 
 Opens a folder **6.7× faster than File Explorer** in our Windows 0.3.4 test.<br>
-Tabs, split view, instant filtering and video previews in a **1.06 MB** Windows installer.
+Tabs, split view, instant filtering and video previews in a **1.10 MB** Windows installer.
 
-**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.6/Fern-v0.3.6-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)**
+**[Download for Windows](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.7/Fern-v0.3.7-windows-x64-setup.exe)** · **[macOS](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg)**
 
 Free during beta. No account, subscription or activation.<br>
 <sub>The Windows installer is unsigned. The macOS build is experimental. <a href="#get-started">Setup guide</a></sub>
@@ -24,11 +24,11 @@ Free during beta. No account, subscription or activation.<br>
     <td align="center" width="220"><h2>184 ms</h2>from launch to<br>files on screen</td>
     <td align="center" width="220"><h2>201 ms</h2>the same launch, into a<br>folder of 100,000 files</td>
     <td align="center" width="220"><h2>4.3 MB</h2>private memory<br>with a folder open</td>
-    <td align="center" width="220"><h2>1.06 MB</h2>complete Windows<br>installer</td>
+    <td align="center" width="220"><h2>1.10 MB</h2>complete Windows<br>installer</td>
   </tr>
 </table>
 
-<sub>Installer size from Fern 0.3.6. Screenshot, speed and memory from 0.3.4 on Windows 11 with an Intel Core i5-13400F. <a href="#how-we-measured">How we measured</a></sub>
+<sub>Installer size from Fern 0.3.7. Screenshot, speed and memory from 0.3.4 on Windows 11 with an Intel Core i5-13400F. <a href="#how-we-measured">How we measured</a></sub>
 
 </div>
 
@@ -44,18 +44,18 @@ Free during beta. No account, subscription or activation.<br>
 
 Fern’s slowest timed launch was 216 ms. File Explorer’s fastest was 1,200 ms.
 
-<img src="assets/size-light.svg#gh-light-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.06 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
-<img src="assets/size-dark.svg#gh-dark-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.06 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
+<img src="assets/size-light.svg#gh-light-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.10 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
+<img src="assets/size-dark.svg#gh-dark-mode-only" width="900" alt="Bar chart of Windows download sizes. Fern 1.10 MB, Explorer++ 2.4 MB, File Pilot 2.6 MB, XYplorer 6.7 MB, Total Commander 7.5 MB, Double Commander 10.6 MB and OneCommander 69.1 MB.">
 
 | Windows download | Size | Compared with Fern |
 | --- | ---: | ---: |
-| **Fern 0.3.6** installer | **1.06 MB** | |
-| Explorer++ 1.4.0 ZIP | 2.4 MB | 2.3× the size |
-| File Pilot 0.8.5 app | 2.6 MB | 2.4× the size |
-| XYplorer ZIP | 6.7 MB | 6.3× the size |
-| Total Commander 64-bit installer | 7.5 MB | 7.1× the size |
-| Double Commander 1.2.12 installer | 10.6 MB | 10× the size |
-| OneCommander 3.108 installer | 69.1 MB | 65× the size |
+| **Fern 0.3.7** installer | **1.10 MB** | |
+| Explorer++ 1.4.0 ZIP | 2.4 MB | 2.2× the size |
+| File Pilot 0.8.5 app | 2.6 MB | 2.3× the size |
+| XYplorer ZIP | 6.7 MB | 6× the size |
+| Total Commander 64-bit installer | 7.5 MB | 6.8× the size |
+| Double Commander 1.2.12 installer | 10.6 MB | 9.6× the size |
+| OneCommander 3.108 installer | 69.1 MB | 63× the size |
 
 These apps differ in features and packaging, so size is only one part of the picture. We timed Fern against File Explorer only.
 
@@ -64,7 +64,7 @@ These apps differ in features and packaging, so size is only one part of the pic
 - **Built in Rust.** The Windows app is Rust from the window down, and the same Rust filter engine finds your files on Windows and macOS. The codebase holds about 70,000 lines of Rust, tests included.
 - **Native on both desktops.** Win32 on Windows and SwiftUI on macOS. No Electron.
 - **Big folders are fine.** Going from 23 items to 100,000 files adds 17 ms before the first rows appear.
-- **Tested on Windows.** All 672 standard Rust tests passed for 0.3.6.
+- **Tested on Windows.** All 716 standard Rust tests passed for 0.3.7.
 - **Private.** Fern sends nothing automatically. Crash reports stay on your computer until you choose to share one.
 
 ### Open 100,000 files, then find one day
@@ -109,15 +109,15 @@ These apps differ in features and packaging, so size is only one part of the pic
 
 ## Download Fern
 
-**Windows 0.3.6** lets you select, rename and delete files right in your search results, or extract a ZIP you found. More downloads have a preview, such as text files and JPG pictures. A fast double-click no longer starts a rename by mistake. It also starts on PCs without the Visual C++ runtime, where 0.3.5 failed. **macOS remains on 0.3.4**.
+**Windows 0.3.7** moves more smoothly. Files glide when you turn the mouse wheel, the window keeps up better while you resize it, and long lists and big searches respond faster. A click no longer lands on another file when the list changes under your mouse. **macOS remains on 0.3.4**.
 
 **Mac keyboard fix** · After you double-click a folder, you can use the arrow keys immediately, even while files are loading. If you installed the original Mac 0.3.4, download the updated DMG below and replace your copy. The app still shows 0.3.4.
 
-[Windows 0.3.6 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.6) · [Mac 0.3.4 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
+[Windows 0.3.7 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.7) · [Mac 0.3.4 notes](https://github.com/Tapoozz/Fern-Releases/releases/tag/v0.3.4) · [All versions](https://github.com/Tapoozz/Fern-Releases/releases) · [Report a bug](https://github.com/Tapoozz/Fern-Releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/Tapoozz/Fern-Releases/issues/new?template=feature.yml)
 
 | System | Version | Download | Checksum |
 | --- | --- | --- | --- |
-| [Windows x64](#windows) | 0.3.6 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.6/Fern-v0.3.6-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.6/Fern-v0.3.6-windows-x64-setup.exe.sha256) |
+| [Windows x64](#windows) | 0.3.7 | [Windows installer (.exe)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.7/Fern-v0.3.7-windows-x64-setup.exe) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.7/Fern-v0.3.7-windows-x64-setup.exe.sha256) |
 | [macOS 13 or later · Apple Silicon](#macos) | 0.3.4 | [Mac keyboard fix (.dmg)](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg) | [SHA-256](https://github.com/Tapoozz/Fern-Releases/releases/download/v0.3.4/Fern-v0.3.4-macos-arm64-keyboard-fix.dmg.sha256) |
 
 The Mac build is **experimental**. The Windows installer is **unsigned**.
@@ -134,7 +134,7 @@ Save the installer and its matching `.sha256` file in the same folder. Open a te
 1. In PowerShell, run the command below. Compare the result with the first value in the checksum file. Uppercase and lowercase letters are equivalent.
 
    ```powershell
-   (Get-FileHash .\Fern-v0.3.6-windows-x64-setup.exe -Algorithm SHA256).Hash
+   (Get-FileHash .\Fern-v0.3.7-windows-x64-setup.exe -Algorithm SHA256).Hash
    ```
 
 2. If an older ZIP copy opens your folders by default, restore the previous defaults in that copy under **View → Preferences → Folder defaults** before switching. Keep the old executable until you finish.
@@ -240,7 +240,7 @@ Fern started a new process every time. File Explorer opened a new window from th
 
 **Memory.** Fern used 4.3 MB of private memory in the small folder and 29 MB with 100,000 files, read 6 seconds after launch. Private memory leaves out pages Windows can share between apps. The total working set was about 37 MB and 62 MB. Previews use more. These figures use Task Manager’s units (1 MB = 1,048,576 bytes). We left File Explorer out because it shares its process with the desktop and taskbar.
 
-**Download size.** We read the file sizes reported by each publisher’s server. The other apps were checked on December 22, 2026. The Fern 0.3.6 installer is 1,056,667 bytes. Download sizes use 1 MB = 1,000,000 bytes.
+**Download size.** We read the file sizes reported by each publisher’s server. The other apps were checked on December 22, 2026. The Fern 0.3.7 installer is 1,104,572 bytes. Download sizes use 1 MB = 1,000,000 bytes.
 
 ## Feedback
 
